@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>CareLink</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>carelink_app</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	
+	<!-- Location Permissions -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>CareLink uses your location to provide personalized wellness recommendations based on your environment and to track outdoor activities for better health insights.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>CareLink uses your location to provide personalized wellness recommendations and track outdoor activities for comprehensive health insights.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>CareLink uses your location to provide personalized wellness recommendations and track outdoor activities for comprehensive health insights.</string>
+	
+	<!-- Motion and Fitness Permissions -->
+	<key>NSMotionUsageDescription</key>
+	<string>CareLink accesses motion data to track your physical activity and provide accurate wellness insights.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>CareLink would like to access your health data to provide comprehensive wellness tracking and insights.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>CareLink would like to update your health data with tracked wellness activities and mood entries.</string>
+	
+	<!-- App Usage and Screen Time (iOS 14+) -->
+	<key>NSScreenTimeUsageDescription</key>
+	<string>CareLink needs access to screen time data to help you maintain healthy digital habits and provide personalized recommendations for digital wellness.</string>
+	
+	<!-- Camera and Photo Library (for profile pictures, mood journals) -->
+	<key>NSCameraUsageDescription</key>
+	<string>CareLink uses the camera to let you add photos to your mood journal entries and profile.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>CareLink accesses your photo library to let you add meaningful images to your wellness journal.</string>
+	
+	<!-- Microphone (for guided meditation recordings) -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>CareLink uses the microphone for guided meditation sessions and voice notes in your wellness journal.</string>
+	
+	<!-- Notifications -->
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>CareLink sends notifications to remind you about wellness habits, mood check-ins, and mindful breaks.</string>
+	
+	<!-- Background App Refresh -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>background-fetch</string>
+		<string>background-processing</string>
+		<string>location</string>
+	</array>
+	
+	<!-- Required for iOS 14+ Screen Time access -->
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.developer.family-controls</string>
+	</dict>
+	
+</dict>
+</plist>

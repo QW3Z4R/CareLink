@@ -1,0 +1,42 @@
+name: carelink_app
+description: A comprehensive digital wellbeing and mental health app
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  postgres: ^2.6.2
+  shared_preferences: ^2.2.2
+  fl_chart: ^0.64.0
+  intl: ^0.18.1
+  flutter_local_notifications: ^16.1.0
+  permission_handler: ^11.0.1
+  provider: ^6.0.5
+  uuid: ^4.1.0
+  http: ^1.1.0
+  geolocator: ^10.1.0
+  location: ^5.0.3
+  device_info_plus: ^9.1.0
+  usage_stats: ^1.3.0
+  app_usage: ^2.0.1
+  url_launcher: ^6.2.1
+  cryptography: ^2.7.0
+  crypto: ^3.0.3
+  encrypt: ^5.0.1
+  pointycastle: ^3.7.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/audio/
